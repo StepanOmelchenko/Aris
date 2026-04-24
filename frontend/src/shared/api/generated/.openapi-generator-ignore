@@ -1,0 +1,9 @@
+.gitignore
+.npmignore
+.openapi-generator/
+.openapi-generator-ignore
+docs/
+git_push.sh
+README.md
+api/index.ts
+index.ts

@@ -1,0 +1,44 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite --port 8080 --host",
+    "dev": "vite --port 8080 --host",
+    "build": "vite build",
+    "serve": "vite preview",
+    "clean": "rm -rf ./build ./node_modules",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css,md}\"",
+    "docer:gen:api": "docker run --rm -v \"%cd%/..:/local\" openapitools/openapi-generator-cli generate -i /local/docs/openapi.yaml -g typescript-axios -o /local/frontend/src/shared/api/generated --additional-properties=apiPackage=api,modelPackage=models,withSeparateModelsAndApi=true"
+  },
+  "dependencies": {
+    "@rollup/rollup-win32-x64-msvc": "^4.60.2",
+    "@tanstack/react-query": "^5.99.2",
+    "antd": "^6.3.6",
+    "axios": "^1.15.2",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "react-router-dom": "^7.14.2",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@openapitools/openapi-generator-cli": "^2.31.1",
+    "@types/node": "25.0.0",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.2",
+    "eslint": "^10.2.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.5.0",
+    "prettier": "^3.8.3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.59.0",
+    "vite": "7.2.7"
+  }
+}

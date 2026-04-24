@@ -1,0 +1,16 @@
+api.ts
+api/auth-api.ts
+api/books-api.ts
+api/health-api.ts
+base.ts
+common.ts
+configuration.ts
+models/authenticate-user-request.ts
+models/authenticate-user200-response.ts
+models/authenticate-user400-response.ts
+models/book-response.ts
+models/get-health500-response.ts
+models/index.ts
+models/inline-object.ts
+models/publish-book-request.ts
+models/update-book-request.ts
